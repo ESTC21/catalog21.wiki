@@ -5,7 +5,7 @@ Catalog21 is part of an extended suite of software that runs the estc21 <beta av
 * estc21_solr:  a Solr/Lucene instance that provides the datastore for the application.
 * estc21_rdf_indexer:  A Java application that parses MARC data and exports records as RDF.
 * Catalog21:  A Rails application that provides an API to the SOLR index.
-* Collex21:  A Rails web application that provides user functionality to interact with the ESTC21.  Catalog21 is the web gateway to the ESTC21.
+* Collex21:  A Rails web application that provides user functionality to interact with the ESTC21.  Collex21 is the web gateway to the ESTC21.
 
 The below diagram depicts the interaction between these various packages:
 
