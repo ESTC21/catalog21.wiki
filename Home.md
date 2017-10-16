@@ -10,6 +10,6 @@ Catalog21 is part of an extended suite of software that runs the estc21 <beta av
 The below diagram depicts the interaction between these various packages:
 
 
-! (http://ds.lib.ucdavis.edu/estc21/estc21_ecosystem_overview.png)
+![ESTC21 Catalog]http://ds.lib.ucdavis.edu/estc21/estc21_ecosystem_overview.png)
 
 For more information on the application, see relevant Wiki pages.
