@@ -1,5 +1,6 @@
 All of the indexing is handled by executing rake tasks from the Catalog directory.
-The general workflow for indexing is as follows:
+
+The general workflow for **Indexing a New Archive** is as follows:
 
 Test the new RDF and see if it is error-free with this command:
 
@@ -28,3 +29,12 @@ main index. This is done by executing:
     rake solr_index:merge_archive archive=name
 
 When it completes, the new archive will be part of the main index.
+
+**To Add New Items to an Existing Archive**, use the following command:
+
+    rake solr_index:inex archive=name append=true
+
+If you want to **Delete and Existing Archive and Index Records to a New Archive** use the 
+following command:
+
+    rake solr_index:index archive=name append=false
